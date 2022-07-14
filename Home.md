@@ -1,2 +1,2 @@
-Welcome to the TestProject wiki!<br>\n
+Welcome to the TestProject wiki!
 # Hello World !!!
